@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "475854248366",
+    "firebase_url": "https://interview-test-5cb5e-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "interview-test-5cb5e",
+    "storage_bucket": "interview-test-5cb5e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:475854248366:android:a5cca770b737088fc1103f",
+        "android_client_info": {
+          "package_name": "com.ystory.interviewtest"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "475854248366-jr6s9lef0itjka0od7cqf4t7klm2sk8n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDW9NYegu6tXYHanIq8ei3KDH-_IW-eRYg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "475854248366-jr6s9lef0itjka0od7cqf4t7klm2sk8n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "475854248366-hki3s0vok77fgartbm0aam84td79m1jr.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.ystory.interviewtest"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
